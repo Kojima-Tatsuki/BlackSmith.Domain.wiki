@@ -2,6 +2,6 @@
 
 ## Player
 
-## Enemy
+## Battle NPC
 
-## NPC
+## Town NPC
